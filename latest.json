@@ -1,6 +1,6 @@
 {
- "version": "2026.12.10.5",
- "datei": "lichtprobe-2026.12.10.5.lpupdate",
- "groesse": 766101,
- "notiz": "Programme in der Automatik: Felder bearbeiten (✎ Bearbeiten), eigene Seiten (+ Seite), 22 Schritt-Vorlagen (Farbwechsel, Lauflicht, Atmen …). Alte Programme landen auf „Meine Programme“."
+ "version": "2026.12.10.6",
+ "datei": "lichtprobe-2026.12.10.6.lpupdate",
+ "groesse": 767576,
+ "notiz": "Farben blenden jetzt über die Überblendzeit. Übergang zwischen den Stufen der Automatik auch in Sekunden (5/10/20 s)."
 }
