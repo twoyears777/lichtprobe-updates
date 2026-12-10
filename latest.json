@@ -1,6 +1,6 @@
 {
- "version": "2026.12.9.4",
- "datei": "lichtprobe-2026.12.9.4.lpupdate",
- "groesse": 719298,
- "notiz": "Flüssiger: Scheinwerfer-Gehäuse mit weniger Zeichenaufrufen, Schatten bei Kamerafahrt bleiben stehen"
+ "version": "2026.12.10.1",
+ "datei": "lichtprobe-2026.12.10.1.lpupdate",
+ "groesse": 723844,
+ "notiz": "Schönere Lichtkegel (keine Geisterkreise mehr, heller Kern bei Beams); Beams der Automatik spielen geplante Bilder mit Pausen statt Dauer-Gewackel"
 }
