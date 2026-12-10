@@ -1,6 +1,6 @@
 {
- "version": "2026.12.10.6",
- "datei": "lichtprobe-2026.12.10.6.lpupdate",
- "groesse": 767576,
- "notiz": "Farben blenden jetzt über die Überblendzeit. Übergang zwischen den Stufen der Automatik auch in Sekunden (5/10/20 s)."
+ "version": "2026.12.10.7",
+ "datei": "lichtprobe-2026.12.10.7.lpupdate",
+ "groesse": 777197,
+ "notiz": "DMX-Ausgabe über das ENTTEC DMX USB Pro (braucht das neue Programm 1.2)"
 }
