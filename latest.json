@@ -1,6 +1,6 @@
 {
- "version": "2026.12.10.4",
- "datei": "lichtprobe-2026.12.10.4.lpupdate",
- "groesse": 758997,
- "notiz": "Eigene Programme (Schritte aufnehmen und abspielen); Vorlagen für Bewegung, Helligkeit und Farbe mit Verteilung wie bei großen Pulten; Geräte im Pult hinzufügen ohne 3D-Fenster; Tempo-Feld mit Tap auf der Automatik-Seite; mit einem Bildschirm bleibt das Pult allein"
+ "version": "2026.12.10.5",
+ "datei": "lichtprobe-2026.12.10.5.lpupdate",
+ "groesse": 766101,
+ "notiz": "Programme in der Automatik: Felder bearbeiten (✎ Bearbeiten), eigene Seiten (+ Seite), 22 Schritt-Vorlagen (Farbwechsel, Lauflicht, Atmen …). Alte Programme landen auf „Meine Programme“."
 }
