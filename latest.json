@@ -1,6 +1,6 @@
 {
- "version": "2026.12.10.7",
- "datei": "lichtprobe-2026.12.10.7.lpupdate",
- "groesse": 777197,
- "notiz": "DMX-Ausgabe über das ENTTEC DMX USB Pro (braucht das neue Programm 1.2)"
+ "version": "2026.12.11.1",
+ "datei": "lichtprobe-2026.12.11.1.lpupdate",
+ "groesse": 1010542,
+ "notiz": "Pult-Optik, Live-Leiste, Zeit-Fader im Master, Effekte wechseln weich, Live-Absicherungen (für alle Neuerungen: Programm 1.2.1)"
 }
